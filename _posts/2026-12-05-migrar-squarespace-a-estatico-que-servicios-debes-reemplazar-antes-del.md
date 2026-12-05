@@ -2,14 +2,12 @@
 layout: post
 title: "Migrar Squarespace a estático: qué servicios debes reemplazar antes del cambio"
 description: "Aprende qué funciones de Squarespace no viajan con una exportación estática y cómo probar formularios, ventas y reservas antes de cambiar de hosting."
-date: 2026-12-05 17:35:06 +0000
+date: 2026-12-05 17:41:29 +0000
 categories: [herramientas, tutoriales]
 tags: [squarespace, hosting-estatico, migracion-web, exflow]
 canonical_url: ""
 image: "/assets/img/posts/2026-12-05-migrar-squarespace-a-estatico-que-servicios-debes-reemplazar-antes-del/cover-7c644450be8d.webp"
 ---
-
-# Migrar Squarespace a estático: qué servicios debes reemplazar antes del cambio
 
 Pasar un sitio de Squarespace a hosting estático puede conservar páginas, diseño, imágenes y navegación, pero no sustituye por sí solo los servicios que ocurren en los servidores de Squarespace. Antes de cambiar el dominio, identifica cada formulario, pago, reserva, área privada y búsqueda, decide su reemplazo y pruébalo en una URL temporal.
 
