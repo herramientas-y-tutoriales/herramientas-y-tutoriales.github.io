@@ -2,7 +2,7 @@
 layout: post
 title: "Cómo comprobar el contraste de una campaña antes de publicarla"
 description: "Una revisión breve de contraste para textos, botones y foco antes de publicar una campaña o una página de producto."
-date: 2026-12-06 17:36:45 +0000
+date: 2026-12-06 17:44:35 +0000
 categories: [herramientas, tutoriales]
 tags: [accesibilidad, diseno-web, contraste, campanas, herramientas-online]
 canonical_url: ""
@@ -50,7 +50,7 @@ Abre el [Color Contrast Checker de Tiny Online Tools](https://tiny-online.tools/
 
 ## Dos fallos que el número no resuelve solo
 
-Un contraste correcto no arregla un mensaje ambiguo ni un diseño que depende únicamente del color. Si “agotado” y “disponible” solo se diferencian por rojo y verde, añade una etiqueta, icono o texto. Y si hay una foto de producto retocada, no uses el contraste como excusa para tapar información útil: primero decide qué cambio visual es honesto con esta pauta para [evaluar si una distracción se puede borrar de una foto de producto](https://herramientas-y-tutoriales.github.io/2026/11/29/como-decidir-si-una-distraccion-se-puede-borrar-de-una-foto-de-producto/).
+Un contraste correcto no arregla un mensaje ambiguo ni un diseño que depende únicamente del color. Si “agotado” y “disponible” solo se diferencian por rojo y verde, añade una etiqueta, icono o texto. Si la campaña muestra variantes, comprueba además que el color no esté intentando explicar por sí solo qué producto se vende: esta guía sobre [muestras de color en Shopify](https://herramientas-y-tutoriales.github.io/2026/10/13/como-elegir-muestras-de-color-para-una-coleccion-shopify/) ayuda a decidir qué información debe acompañar a cada muestra.
 
 Tampoco sustituyas la jerarquía por color. Un botón puede cumplir 3:1 y seguir enterrado entre cinco llamadas iguales. Deja una acción principal, una secundaria y suficiente espacio alrededor. Si estás preparando una ficha de producto, la misma disciplina ayuda al [limpiar texto de proveedor antes de publicarlo](https://herramientas-y-tutoriales.github.io/2026/11/28/como-limpiar-texto-de-proveedor-antes-de-publicarlo-en-una-ficha-de-pr/): lo que no aporta decisión puede competir con lo que sí importa.
 
