@@ -62,7 +62,7 @@ El cambio técnico suele concentrarse en el `action` del formulario o en el cód
 5. El enlace de origen y la página de agradecimiento funcionan con tu dominio de prueba.
 6. El equipo sabe qué hacer si el endpoint falla o llega spam.
 
-Hazlo desde móvil además de escritorio. Una transición o un script puede verse perfecto en la pantalla grande y romper el botón en un breakpoint. La [guía para exportar Framer antes de entregarlo a un cliente](https://herramientas-y-tutoriales.github.io/2026/12/01/como-exportar-un-sitio-framer-antes-de-entregarlo-a-un-cliente/) es un buen complemento para revisar propiedad, rutas y materiales de la entrega.
+Hazlo desde móvil además de escritorio. Una transición o un script puede verse perfecto en la pantalla grande y romper el botón en un breakpoint. La [guía para exportar Framer antes de entregarlo a un cliente](https://herramientas-y-tutoriales.github.io/2026/09/16/como-exportar-un-sitio-de-framer-antes-de-entregarlo-a-un-cliente/) es un buen complemento para revisar propiedad, rutas y materiales de la entrega.
 
 ![Revisión de activos, enlaces y movimiento en varios dispositivos](/assets/img/posts/2026-12-07-como-mantener-activos-los-formularios-al-sacar-un-sitio-framer-de-fram/image-02-d055d8c214f4.webp)
 
@@ -70,7 +70,7 @@ Hazlo desde móvil además de escritorio. Una transición o un script puede vers
 
 Con los formularios conectados, sirve la carpeta exportada desde un entorno de staging; abrir el `index.html` con doble clic no reproduce siempre el comportamiento real de rutas y recursos. Comprueba navegación, enlaces internos, imágenes, fuentes, metadatos, páginas 404, redirecciones, responsive y las animaciones que importan para la venta.
 
-Para no perder señales de búsqueda durante una mudanza, aplica también esta revisión de [CMS y activos al exportar Webflow a HTML](https://herramientas-y-tutoriales.github.io/2026/12/02/exportar-webflow-a-html-revision-de-cms-y-activos-antes-del-cambio/): aunque Webflow y Framer no son iguales, la disciplina de inventariar URLs, recursos y contenido antes del corte es la misma. Y si el proyecto procede de Squarespace, el [mapa de servicios previo a la exportación](https://herramientas-y-tutoriales.github.io/2026/12/01/como-preparar-un-mapa-de-servicios-antes-de-exportar-squarespace/) ayuda a no confundir archivos con servicios vivos.
+Para no perder señales de búsqueda durante una mudanza, aplica también esta revisión de [CMS y activos al exportar Webflow a HTML](https://herramientas-y-tutoriales.github.io/2026/12/02/exportar-webflow-a-html-revision-de-cms-y-activos-antes-del-cambio/): aunque Webflow y Framer no son iguales, la disciplina de inventariar URLs, recursos y contenido antes del corte es la misma. Si el proyecto procede de Squarespace, aplica la misma separación entre archivos y servicios vivos antes de decidir el destino de cada integración.
 
 ## Publica con un plan de vuelta atrás
 
