@@ -2,14 +2,12 @@
 layout: post
 title: "Cómo cambiar el dominio de un sitio Framer estático con vuelta atrás"
 description: "Prepara una tarjeta de corte para mover un sitio Framer a hosting estático, probarlo sin riesgos y volver atrás si hace falta."
-date: 2026-12-27 10:40:32 +0000
+date: 2026-12-27 10:47:27 +0000
 categories: [herramientas, tutoriales]
 tags: [framer, hosting-estatico, dominios, migracion-web, exflow]
 canonical_url: ""
 image: "/assets/img/posts/2026-12-27-como-cambiar-el-dominio-de-un-sitio-framer-estatico-con-vuelta-atras/cover-f9cb4a035dd4.webp"
 ---
-
-# Cómo cambiar el dominio de un sitio Framer estático con vuelta atrás
 
 Cambiar el dominio de un sitio Framer por una copia estática no debería ser un salto de fe. La forma más segura es preparar una tarjeta de corte: qué archivo se publica, qué servicios se sustituyen, qué pruebas hacen falta y cómo se revierte el DNS. Así puedes conservar el diseño de Framer y decidir dónde se aloja el resultado sin descubrir un formulario roto cuando el dominio ya apunta fuera.
 
