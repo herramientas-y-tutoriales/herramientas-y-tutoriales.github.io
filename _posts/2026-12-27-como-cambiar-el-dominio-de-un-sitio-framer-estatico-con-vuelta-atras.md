@@ -2,12 +2,14 @@
 layout: post
 title: "Cómo cambiar el dominio de un sitio Framer estático con vuelta atrás"
 description: "Prepara una tarjeta de corte para mover un sitio Framer a hosting estático, probarlo sin riesgos y volver atrás si hace falta."
-date: 2026-12-27 10:47:27 +0000
+date: 2026-12-27 10:47:28 +0000
 categories: [herramientas, tutoriales]
 tags: [framer, hosting-estatico, dominios, migracion-web, exflow]
 canonical_url: ""
-image: "/assets/img/posts/2026-12-27-como-cambiar-el-dominio-de-un-sitio-framer-estatico-con-vuelta-atras/cover-f9cb4a035dd4.webp"
+image: "/assets/img/posts/2026-12-27-como-cambiar-el-dominio-de-un-sitio-framer-estatico-con-vuelta-atras/cover-2dc9cff7e478.webp"
 ---
+
+# Cómo cambiar el dominio de un sitio Framer estático con vuelta atrás
 
 Cambiar el dominio de un sitio Framer por una copia estática no debería ser un salto de fe. La forma más segura es preparar una tarjeta de corte: qué archivo se publica, qué servicios se sustituyen, qué pruebas hacen falta y cómo se revierte el DNS. Así puedes conservar el diseño de Framer y decidir dónde se aloja el resultado sin descubrir un formulario roto cuando el dominio ya apunta fuera.
 
@@ -15,7 +17,7 @@ Framer permite publicar en su subdominio o conectar un dominio propio desde los 
 
 Para crear la copia, [ExFlow para Framer](https://exflow.site/framer) convierte un sitio publicado en HTML, CSS, JavaScript, fuentes y medios estáticos. Después puedes descargar un ZIP o enviarlo a Git, S3 o FTP. No sustituye un plan de corte: te entrega una base que puedes probar antes de tocar el dominio.
 
-![Tarjetas visuales para separar los servicios de un sitio Framer antes de exportarlo](/assets/img/posts/2026-12-27-como-cambiar-el-dominio-de-un-sitio-framer-estatico-con-vuelta-atras/image-01-5abd11e9e507.webp)
+![Tarjetas visuales para separar los servicios de un sitio Framer antes de exportarlo](/assets/img/posts/2026-12-27-como-cambiar-el-dominio-de-un-sitio-framer-estatico-con-vuelta-atras/image-01-7b45e34d9ca0.webp)
 
 ## La tarjeta de corte: cuatro cosas que anotar
 
@@ -44,7 +46,7 @@ Una copia estática suele conservar la apariencia: páginas, estilos, fotos, ví
 
 Usa esta regla sencilla: **si una acción entrega datos a alguien o pide datos a un servidor, compruébala fuera de Framer**. Para cada servicio, escribe el nuevo proveedor, el propietario de la cuenta y una prueba concreta. Por ejemplo: enviar un formulario de prueba y comprobar que llega; hacer una búsqueda real; aceptar las cookies y revisar el evento.
 
-![Conmutador visual para probar un cambio de dominio y volver atrás](/assets/img/posts/2026-12-27-como-cambiar-el-dominio-de-un-sitio-framer-estatico-con-vuelta-atras/image-02-ac9ef46313e9.webp)
+![Conmutador visual para probar un cambio de dominio y volver atrás](/assets/img/posts/2026-12-27-como-cambiar-el-dominio-de-un-sitio-framer-estatico-con-vuelta-atras/image-02-390eb7d6130d.webp)
 
 ## 3. Prueba el sitio desde la URL temporal
 
@@ -72,7 +74,7 @@ No borres la configuración existente mientras pruebas. Reduce el riesgo dejando
 
 No confundas «el DNS ha cambiado» con «la migración ha terminado». Durante la ventana de propagación, revisa el dominio con y sin `www`, las rutas de mayor tráfico y el móvil. Mantén el acceso a Framer hasta que el nuevo sitio haya pasado las pruebas reales.
 
-![Lista visual de rutas, imágenes, móvil y búsqueda para revisar un sitio estático](/assets/img/posts/2026-12-27-como-cambiar-el-dominio-de-un-sitio-framer-estatico-con-vuelta-atras/image-03-c85c2a2ec60c.webp)
+![Lista visual de rutas, imágenes, móvil y búsqueda para revisar un sitio estático](/assets/img/posts/2026-12-27-como-cambiar-el-dominio-de-un-sitio-framer-estatico-con-vuelta-atras/image-03-8861548b386d.webp)
 
 ## 5. Cierra el corte con una copia recuperable
 
